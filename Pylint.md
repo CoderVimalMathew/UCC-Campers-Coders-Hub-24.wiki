@@ -15,8 +15,8 @@ A linter is a tool that analyzes source code to:
 ![How Pylint works](https://github.com/CoderVimalMathew/coolcodes/blob/main/images/Screenshot%20from%202024-09-25%2021-24-24.png)
 
 ## Websites..
-* Python package index:  https://pypi.org/project/pylint/
-* Documentation: https://pylint.readthedocs.io/en/stable/
+* Python package index:  [PyPI on Pylint](https://pypi.org/project/pylint/)
+* Documentation: [Pylint documentation](https://pylint.readthedocs.io/en/stable/)
 
 ## Installing Pylint
 Pylint can be installed using the Python package manager, pip:
@@ -73,7 +73,7 @@ F: **Fatal** (critical issues that prevent further analysis).
 I: **Information** (Informational messages).
 
 * The second character onwards represents the specific error.
-Complete list: Messages overview - [Messages](https://pylint.readthedocs.io/en/stable/user_guide/messages/messages_overview.html) 
+* In [Messages](https://pylint.readthedocs.io/en/stable/user_guide/messages/messages_overview.html), you can see the complete list of messages
 
 Some examples:
 > 0303 - Trailing whitespace
@@ -113,7 +113,9 @@ With tab, even though perfectly aligned, it's actually 5 spaces instead of 8.
 * Pylint flags missing docstrings in:
 
 _Modules_
+
 _Classes_
+
 _Functions_
 * So we have to add comments on our program.
 ## Program with docstrings
