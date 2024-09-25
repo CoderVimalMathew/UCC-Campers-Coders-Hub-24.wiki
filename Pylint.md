@@ -1,7 +1,9 @@
 # Pylint   ![Logo](https://github.com/CoderVimalMathew/coolcodes/blob/main/images/1683645750717.png)
 
 Prepared by
-### Vimal Mathew
+**_Vimal Mathew_**
+
+***
 
 ## What is a linter?
 
