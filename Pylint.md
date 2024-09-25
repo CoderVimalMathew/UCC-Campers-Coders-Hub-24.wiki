@@ -1,6 +1,8 @@
-# Pylint                              ![Logo](https://github.com/CoderVimalMathew/coolcodes/blob/main/images/1683645750717.png)
+# Pylint   ![Logo](https://github.com/CoderVimalMathew/coolcodes/blob/main/images/1683645750717.png)
+
 Prepared by
-Vimal Mathew
+### Vimal Mathew
+
 ## What is a linter?
 
 A linter is a tool that analyzes source code to:
