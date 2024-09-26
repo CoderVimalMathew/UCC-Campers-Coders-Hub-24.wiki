@@ -38,7 +38,9 @@ Pylint can be installed using the Python package manager, pip:
 
 ## Pylint follows PEP8
 1. Naming Conventions:
+
 Classes: Use PascalCase 
+
 Functions/Variables: Use snake_case 
 2. Docstrings:
 Add docstrings for modules, classes, and functions to describe their purpose.
