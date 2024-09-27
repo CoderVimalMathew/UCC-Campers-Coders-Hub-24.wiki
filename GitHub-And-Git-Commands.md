@@ -16,6 +16,7 @@ Documentation            : https://git-scm.com/doc
 
 ### Configuration
 git config –global user.name “[name]”
+
 git config –global user.email “[email address]”
 
 
@@ -35,6 +36,7 @@ Commit State( or Repository)
 
 
 1.Setup your name
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.p# ng)
 2.Setup your email
 After configuration, Git bash :
 
