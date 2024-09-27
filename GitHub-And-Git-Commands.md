@@ -16,8 +16,9 @@ Documentation            : https://git-scm.com/doc
 ## ## 
 
 
+# Phases of VC
+Phases of Version Control Process
 
-# Phases of Version Control Process
 Working Directory (or Working Tree): This is where you actively modify your files.
 
 Staging Area (or Index): Before committing changes, you need to stage them. This area acts as a buffer
