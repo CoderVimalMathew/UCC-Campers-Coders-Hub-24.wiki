@@ -1,9 +1,9 @@
-# GitHub and Git Commands
-## GitHub
+
+# GitHub
 GitHub is a platform where developers can work together on code and projects. It uses a tool called Git to keep track of changes, so we can see what was      updated, work on different parts, and combine changes easily. People use GitHub to share their code, fix issues, and improve projects. It’s great for both public and private projects, and we can also use it to show our coding skills or create a portfolio.
 
 
-## Git
+# Git
 Git is a tool that helps to track changes in our code, making it easy to manage and collaborate on projects. It allow us to save different versions of our code, go back to previous versions if needed, and see who made changes and why. It’s especially useful when working with a team, as everyone can work on the same project without overwriting each other’s work. Git keeps everything organized and makes coding collaboration smooth.
 
 
