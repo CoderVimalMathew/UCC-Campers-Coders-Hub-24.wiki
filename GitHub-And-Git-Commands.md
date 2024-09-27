@@ -42,8 +42,8 @@ After configuration, Git bash :
 
 
 
-
-# How to Upload Local Code to a Remote Git Repository
+#Upload into remote 
+### How to Upload Local Code to a Remote Git Repository
 _Upload the local code changes to a remote git repository by saving updates_
 
 **Steps**
