@@ -1,6 +1,6 @@
 # GitHub and Git Commands
 ## GitHub
-GitHub is a platform where developers can work together on code and projects.     It uses a tool called Git to keep track of changes, so we can see what was      updated, work on different parts, and combine changes easily. People use GitHub to share their code, fix issues, and improve projects. It’s great for both public and private projects, and we can also use it to show our coding skills or create a portfolio.
+GitHub is a platform where developers can work together on code and projects. It uses a tool called Git to keep track of changes, so we can see what was      updated, work on different parts, and combine changes easily. People use GitHub to share their code, fix issues, and improve projects. It’s great for both public and private projects, and we can also use it to show our coding skills or create a portfolio.
 
 
 ## Git
@@ -9,7 +9,7 @@ Git is a tool that helps to track changes in our code, making it easy to manage 
 
 ### Websites
 GitHub                   : https://github.com
-Bash (Command Line)  : https://git-scm.com/downloads
+Bash (Command Line)      : https://git-scm.com/downloads
 Documentation            : https://git-scm.com/doc
 
 
@@ -614,57 +614,57 @@ Finally, after merging the changes from master into branch1, push(upload) the up
 * ****Quick Overview
 
 # Git Commands
-Basic Git Commands
+## Basic Git Commands
 Git commands are used to manage and track changes in our project’s codebase.
 Common commands include :
-git init: Initializes a new Git repository.
-git clone: Copies an existing repository to our local machine.
-git add: Stages changes to be committed.
-git commit -m “ ”: Saves staged changes with a descriptive message.
-git push: Sends local commits to a remote repository.
-git pull: Fetches and merges changes from a remote repository.
-git status: Shows the current state of the working directory.
+* git init: Initializes a new Git repository.
+* git clone: Copies an existing repository to our local machine.
+* git add: Stages changes to be committed.
+* git commit -m “ ”: Saves staged changes with a descriptive message.
+* git push: Sends local commits to a remote repository.
+* git pull: Fetches and merges changes from a remote repository.
+* git status: Shows the current state of the working directory.
 
 
-
-Git Commands
-Git Branch
+## Git Branch
 The git branch command in Git is used to manage branches in a repository. It allow us to create, list, rename, or delete branches. Branches are separate lines of development, enabling us to work on new features or bug fixes independently of the main code.
 
 
-Create and Delete
+1. Create and Delete
 
-git branch (list all branches)
-git branch <branch_name> (create a new branch)
-git branch -d <branch_name> (delete a branch)
+* git branch (list all branches)
+* git branch <branch_name> (create a new branch)
+* git branch -d <branch_name> (delete a branch)
 
 
-Checkout
+2. Checkout
 Switches to a different branch or creates a new one and switches to it.
-git checkout <branch_name> (switch to an existing branch)
-git checkout -b <new_branch_name> (create a new branch and switch to it)
+* git checkout <branch_name> (switch to an existing branch)
+* git checkout -b <new_branch_name> (create a new branch and switch to it)
 
-Merge
+3. Merge
 Merges the changes from one branch into the current branch.
-git merge <branch_name> (merge the specified branch into the current branch)
-Rebase
+* git merge <branch_name> (merge the specified branch into the current branch)
+
+4. Rebase
 Reapplies commits from the current branch on top of another base branch, maintaining a linear history.
 git rebase <branch_name> (rebase the current branch onto another branch)
-Rename
+
+5. Rename
 Renames the current or specified branch.
 git branch -m <new_branch_name> (rename the current branch)
 git branch -m <old_name> <new_name> (rename a specific branch)
 
 
-Push
+6. Push
 Sends the local commit into a remote repository.
-git push origin <branch_name>
-Pull
+* git push origin <branch_name>
+7. Pull
 Fetches and merges changes from the remote branch to the local branch.
- git pull origin <branch_name>
-List
+* git pull origin <branch_name>
+8. List
 Lists all branches, both local and remote.
-git branch -a
+* git branch -a
 
 Conclusion
 
@@ -674,5 +674,4 @@ GitHub is a platform that helps developers store, share, and collaborate on code
 
 
 
-
-                        Thank you
+Thank you
