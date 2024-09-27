@@ -120,7 +120,7 @@ Changes are updated in the remote repository
 Changes updated in the local repository
 
 # Pull Command
-## Fetch(brings) and Combine changes from a  remote repository into current branch
+_Fetch(brings) and Combine changes from a  remote repository into current branch_
 _We use pull command for this fetching and integrating_
 
 **Steps**
@@ -155,162 +155,33 @@ _ Suppose someone made changes to the master branch on the remote repository, an
 
  _In this case we can use **pull command** to fetch the latest changes from the master branch_
 
+Steps
 
-### Updating the master branch in the remote repository
+* Updating the master branch in the remote repository
 
-###  Make sure we are in the new branch
+* Make sure we are in the new branch
 
-
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
-
-### Fetch the latest changes from remote repository .
-
-
-
-
-
-.
+* Fetch the latest changes from remote repository .
 
 This command will fetch the latest changes from the master branch and merge them into the current branch (here: branch1).
-
-
-
-
-
-
-
-
-
-
-.
 
 Changes are reflected from the Master branch(on remote repository)
                  to the New branch(branch1)
 
 
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
-
-### Pushing the changes to the new branch in the remote repository
-
-
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
+* Pushing the changes to the new branch in the remote repository
 
 Changes are reflected in the remote repository
 
-
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
-
-# An alternative approach for Merging the changes
-
-
-
-
-.
-
 # Pull Request(PR)
+_An alternative approach for Merging the changes_
 
-
-
-
-
-
-
-
-
-
-.
-
-## If there is a change in the new branch(branch1)
- and we needed to merge the changes to the master branch
-
-
-
-
-
-
-
-
-
-
-.
+### If there is a change in the new branch(branch1) and we needed to merge the changes to the master branch
 
 Changes in the new branch
 
-
-
-
-
-.
-
-
-
-
-
-
-
-
-.
-### Create pull request to merge the new branch into the master branch
+**Steps**
+* Create pull request to merge the new branch into the master branch
 
 
 
@@ -328,7 +199,7 @@ Changes in the new branch
 
 .
 
-### Give the description of the push command(optional)
+* Give the description of the push command(optional)
 
 
 
@@ -355,7 +226,7 @@ Changes in the new branch
 
 .
 
-### Click the merge the pull request
+*  Click the merge the pull request
 
 
 
@@ -375,7 +246,7 @@ Changes in the new branch
 
 .
 
-### Click on confirm merge
+*  Click on confirm merge
 
 
 
@@ -415,7 +286,7 @@ Pull request merged successfully
 .
 
 Changes are updated in the new branch
-## We can also use the git commands for staging and saving  the changes instead of doing manually in the GitHub
+_We can also use the git commands for staging and saving  the changes instead of doing manually in the GitHub_
 
 
 
@@ -423,36 +294,22 @@ Changes are updated in the new branch
 
 .
 
-There is no specific Git command for directly merging a pull request. A pull request (PR) is a feature provided by Git hosting platforms like GitHub. It's not part of the core Git command-line functionality but rather a workflow enabled by these platforms
-Saving the changes by using command:
+_There is no specific Git command for directly merging a pull request. A pull request (PR) is a feature provided by Git hosting platforms like GitHub. It's not part of the core Git command-line functionality but rather a workflow enabled by these platforms_
+_Saving the changes by using command:_
 
 
+### Using Git commands for staging and saving the changes
+**Steps**
+* Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
 
-
-
-.
-
-### Staging the changes by using command:
-Git commands for staging and saving the changes
-
-
-
-
-
-.
-
-
-### Uploading(pushing) the Changes to the remote repository
-(Push the new branch into the remote repository(GitHub Repo))
 Finally, after merging the changes from master into branch1, push(upload) the updated branch back to the remote repository.
 
-* ****Quick Overview
+## Quick Overview
 
-# Git Commands
-## Basic Git Commands
-Git commands are used to manage and track changes in our project’s codebase.
-Common commands include :
-* git init: Initializes a new Git repository.
+### Basic Git Commands
+_Git commands are used to manage and track changes in our project’s codebase._
+_Common commands include :_
+   * git init: Initializes a new Git repository.
 * git clone: Copies an existing repository to our local machine.
 * git add: Stages changes to be committed.
 * git commit -m “ ”: Saves staged changes with a descriptive message.
@@ -461,52 +318,49 @@ Common commands include :
 * git status: Shows the current state of the working directory.
 
 
-## Git Branch
-The git branch command in Git is used to manage branches in a repository. It allow us to create, list, rename, or delete branches. Branches are separate lines of development, enabling us to work on new features or bug fixes independently of the main code.
+### Git Branching
+_The git branch command in Git is used to manage branches in a repository. It allow us to create, list, rename, or delete branches. Branches are separate lines of development, enabling us to work on new features or bug fixes independently of the main code._
 
 
 1. Create and Delete
 
-* git branch (list all branches)
-* git branch <branch_name> (create a new branch)
-* git branch -d <branch_name> (delete a branch)
+   * git branch (list all branches)
+   * git branch <branch_name> (create a new branch)
+   * git branch -d <branch_name> (delete a branch)
 
 
 2. Checkout
 Switches to a different branch or creates a new one and switches to it.
-* git checkout <branch_name> (switch to an existing branch)
-* git checkout -b <new_branch_name> (create a new branch and switch to it)
+   * git checkout <branch_name> (switch to an existing branch)
+   * git checkout -b <new_branch_name> (create a new branch and switch to it)
 
 3. Merge
 Merges the changes from one branch into the current branch.
-* git merge <branch_name> (merge the specified branch into the current branch)
+   * git merge <branch_name> (merge the specified branch into the current branch)
 
 4. Rebase
 Reapplies commits from the current branch on top of another base branch, maintaining a linear history.
-git rebase <branch_name> (rebase the current branch onto another branch)
+   * git rebase <branch_name> (rebase the current branch onto another branch)
 
 5. Rename
 Renames the current or specified branch.
-git branch -m <new_branch_name> (rename the current branch)
-git branch -m <old_name> <new_name> (rename a specific branch)
+   * git branch -m <new_branch_name> (rename the current branch)
+   * git branch -m <old_name> <new_name> (rename a specific branch)
 
 
 6. Push
 Sends the local commit into a remote repository.
-* git push origin <branch_name>
+   * git push origin <branch_name>
 7. Pull
 Fetches and merges changes from the remote branch to the local branch.
-* git pull origin <branch_name>
+   * git pull origin <branch_name>
 8. List
 Lists all branches, both local and remote.
-* git branch -a
+   * git branch -a
 
-Conclusion
+# Conclusion
 
-GitHub is a platform that helps developers store, share, and collaborate on code. It works with Git, a version control system, allowing multiple people to work on a project at the same time, track changes, and keep a history of their work. GitHub also makes it easy to showcase projects, contribute to open-source work, and manage software development tasks in one place. Think of it as a social network for coding and project management.
-
-
-
+_GitHub is a platform that helps developers store, share, and collaborate on code. It works with Git, a version control system, allowing multiple people to work on a project at the same time, track changes, and keep a history of their work. GitHub also makes it easy to showcase projects, contribute to open-source work, and manage software development tasks in one place. Think of it as a social network for coding and project management._
 
 
 Thank you
