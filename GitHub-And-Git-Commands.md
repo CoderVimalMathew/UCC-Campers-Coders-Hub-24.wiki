@@ -176,7 +176,7 @@ Changes are reflected in the remote repository
 # Pull Request(PR)
 _An alternative approach for Merging the changes_
 
-### If there is a change in the new branch(branch1) and we needed to merge the changes to the master branch
+_If there is a change in the new branch(branch1) and we needed to merge the changes to the master branch_
 
 Changes in the new branch
 
