@@ -292,7 +292,7 @@ _There is no specific Git command for directly merging a pull request. A pull re
 _Saving the changes by using command:_
 
 
-_Using Git commands for staging and saving the changes_
+**Using Git commands for staging and saving the changes**
 **Steps**
 * Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
 
