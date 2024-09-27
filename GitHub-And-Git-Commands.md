@@ -1,0 +1,678 @@
+# GitHub and Git Commands
+## GitHub
+GitHub is a platform where developers can work together on code and projects.     It uses a tool called Git to keep track of changes, so we can see what was      updated, work on different parts, and combine changes easily. People use GitHub to share their code, fix issues, and improve projects. It’s great for both public and private projects, and we can also use it to show our coding skills or create a portfolio.
+
+
+## Git
+Git is a tool that helps to track changes in our code, making it easy to manage and collaborate on projects. It allow us to save different versions of our code, go back to previous versions if needed, and see who made changes and why. It’s especially useful when working with a team, as everyone can work on the same project without overwriting each other’s work. Git keeps everything organized and makes coding collaboration smooth.
+
+
+### Websites
+GitHub                   : https://github.com
+Bash (Command Line)  : https://git-scm.com/downloads
+Documentation            : https://git-scm.com/doc
+
+
+
+### Configuration
+git config –global user.name “[name]”
+git config –global user.email “[email address]”
+
+
+### Phases of Version Control Process
+Working Directory (or Working Tree):
+        This is where you actively modify your files.
+Staging Area (or Index):
+        Before committing changes, you need to stage them. This area acts as a buffer
+Commit State( or Repository)
+        Once the files are staged, we can commit them. This will creates the snapshot of        the files in the repository
+
+
+
+### Configuration
+
+
+
+
+1.Setup your name
+2.Setup your email
+After configuration, Git bash :
+
+
+
+
+# How to Upload Local Code to a Remote Git Repository
+## Upload the local code changes to a remote git repository by saving updates
+
+       ### Creates a new Git repository to track changes in the project files
+
+
+       ### Preparing(staging) the File for Save and Adding it to the Git Repository
+
+
+        ### Saving the Changes to the Git Repository
+
+        ### .git file will be created
+
+
+
+
+## Create/Login to the GitHub
+
+
+
+## Create a new remote repository
+
+
+
+
+
+
+
+
+## Linking Local Project to a Remote Repository
+
+
+                             ### Uploading  Local Changes to the Remote Repository On The Master Branch
+
+
+                             ### Visible at GitHub as remote repository
+
+
+
+
+
+
+
+# Copy (clone) an Existing Repository to Local Machine
+## Copying an existing repository from remote server to create a local copy.
+ URL of the repository
+
+
+
+### Creating Local Copy of a Remote Repository
+
+
+
+Remote repository is cloned in the local machine
+
+
+
+Status of the copied(cloned) repository
+
+
+
+### Creating a New Version for Different Changes
+# Branching
+## Git branch command
+git branch command is used to create, list, or delete branches in your Git repository.
+git branch command is used to create, list, or delete branches in your Git repository.
+### List the git branches
+
+
+
+### Create a new branch
+### List branches
+
+
+
+### Switching into new branch
+
+
+
+### Modifying the statements in the file
+
+
+
+
+
+
+### Checking the current status of the git repository using git status
+
+
+
+### Preparing the Modified File for Saving
+### Staging the file for saving
+
+
+
+
+### Saving Changes with a Message to Describe the Update
+
+
+
+### Uploading the New Branch to the Remote Repository
+Branch added in the remote repository
+
+
+
+### Checking the current branch
+### Switching the branch into master
+### Merge the changes to the master branch
+  Merging Branch into the Master Branch with the Message
+
+
+### Uploading Merged Changes to the master branch of the Remote Repository
+
+
+
+Changes are updated in the remote repository
+
+
+
+
+Changes updated in the local repository
+
+
+
+
+
+#  Fetch(brings) and Combine changes from a  remote repository into current branch
+             We use pull command for this fetching and integrating
+
+
+
+
+
+### Setting the directory locally
+
+
+
+
+
+### Clone(copying) an existing project from the git repository into the local repository.
+
+###  Navigate into the cloned directory.
+
+### Create a new branch
+
+
+
+
+
+
+### Switch into the new branch
+git checkout  can also be used for switching.
+
+
+
+
+
+### Making changes to the file
+
+
+
+
+
+.
+
+
+
+
+
+### Preparing(staging) the changes for Saving
+
+
+
+
+
+.
+
+
+
+
+
+ ### Saving(commit) the Changes
+
+
+
+
+### Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
+
+
+
+
+
+.
+
+"origin" refers to the default name for the remote repository where the repository is hosted
+
+
+
+
+
+
+
+
+
+
+.
+
+Branch will be visible on the Remote Repository
+
+
+
+
+
+
+
+
+
+
+.
+
+# Suppose someone made changes to the master branch on the remote repository, and we wanted to incorporate those changes into our branch1.
+
+In this case we can use pull command to fetch the latest changes from the master branch
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+### Updating the master branch in the remote repository
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+###  Make sure we are in the new branch
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+### Fetch the latest changes from remote repository .
+
+
+
+
+
+.
+
+This command will fetch the latest changes from the master branch and merge them into the current branch (here: branch1).
+
+
+
+
+
+
+
+
+
+
+.
+
+Changes are reflected from the Master branch(on remote repository)
+                 to the New branch(branch1)
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+### Pushing the changes to the new branch in the remote repository
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+Changes are reflected in the remote repository
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+# An alternative approach for Merging the changes
+
+
+
+
+.
+
+# Pull Request(PR)
+
+
+
+
+
+
+
+
+
+
+.
+
+## If there is a change in the new branch(branch1)
+ and we needed to merge the changes to the master branch
+
+
+
+
+
+
+
+
+
+
+.
+
+Changes in the new branch
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+.
+### Create pull request to merge the new branch into the master branch
+
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+.
+
+### Give the description of the push command(optional)
+
+
+
+
+
+.
+
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+
+
+.
+
+### Click the merge the pull request
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+
+
+.
+
+### Click on confirm merge
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+
+
+.
+Pull request merged successfully
+
+
+
+
+
+
+
+
+
+
+.
+
+
+
+
+
+
+.
+
+Changes are updated in the new branch
+## We can also use the git commands for staging and saving  the changes instead of doing manually in the GitHub
+
+
+
+
+
+.
+
+There is no specific Git command for directly merging a pull request. A pull request (PR) is a feature provided by Git hosting platforms like GitHub. It's not part of the core Git command-line functionality but rather a workflow enabled by these platforms
+Saving the changes by using command:
+
+
+
+
+
+.
+
+### Staging the changes by using command:
+Git commands for staging and saving the changes
+
+
+
+
+
+.
+
+
+### Uploading(pushing) the Changes to the remote repository
+(Push the new branch into the remote repository(GitHub Repo))
+Finally, after merging the changes from master into branch1, push(upload) the updated branch back to the remote repository.
+
+* ****Quick Overview
+
+# Git Commands
+Basic Git Commands
+Git commands are used to manage and track changes in our project’s codebase.
+Common commands include :
+git init: Initializes a new Git repository.
+git clone: Copies an existing repository to our local machine.
+git add: Stages changes to be committed.
+git commit -m “ ”: Saves staged changes with a descriptive message.
+git push: Sends local commits to a remote repository.
+git pull: Fetches and merges changes from a remote repository.
+git status: Shows the current state of the working directory.
+
+
+
+Git Commands
+Git Branch
+The git branch command in Git is used to manage branches in a repository. It allow us to create, list, rename, or delete branches. Branches are separate lines of development, enabling us to work on new features or bug fixes independently of the main code.
+
+
+Create and Delete
+
+git branch (list all branches)
+git branch <branch_name> (create a new branch)
+git branch -d <branch_name> (delete a branch)
+
+
+Checkout
+Switches to a different branch or creates a new one and switches to it.
+git checkout <branch_name> (switch to an existing branch)
+git checkout -b <new_branch_name> (create a new branch and switch to it)
+
+Merge
+Merges the changes from one branch into the current branch.
+git merge <branch_name> (merge the specified branch into the current branch)
+Rebase
+Reapplies commits from the current branch on top of another base branch, maintaining a linear history.
+git rebase <branch_name> (rebase the current branch onto another branch)
+Rename
+Renames the current or specified branch.
+git branch -m <new_branch_name> (rename the current branch)
+git branch -m <old_name> <new_name> (rename a specific branch)
+
+
+Push
+Sends the local commit into a remote repository.
+git push origin <branch_name>
+Pull
+Fetches and merges changes from the remote branch to the local branch.
+ git pull origin <branch_name>
+List
+Lists all branches, both local and remote.
+git branch -a
+
+Conclusion
+
+GitHub is a platform that helps developers store, share, and collaborate on code. It works with Git, a version control system, allowing multiple people to work on a project at the same time, track changes, and keep a history of their work. GitHub also makes it easy to showcase projects, contribute to open-source work, and manage software development tasks in one place. Think of it as a social network for coding and project management.
+
+
+
+
+
+
+                        Thank you
