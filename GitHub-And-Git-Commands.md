@@ -7,26 +7,23 @@ GitHub is a platform where developers can work together on code and projects. It
 Git is a tool that helps to track changes in our code, making it easy to manage and collaborate on projects. It allow us to save different versions of our code, go back to previous versions if needed, and see who made changes and why. It’s especially useful when working with a team, as everyone can work on the same project without overwriting each other’s work. Git keeps everything organized and makes coding collaboration smooth.
 
 
-### Websites
+## Websites
 GitHub                   : https://github.com
 Bash (Command Line)      : https://git-scm.com/downloads
 Documentation            : https://git-scm.com/doc
+## ## 
 
 
-
-### Configuration
+## Configuration
 git config –global user.name “[name]”
 
 git config –global user.email “[email address]”
 
 
-### Phases of Version Control Process
-Working Directory (or Working Tree):
-        This is where you actively modify your files.
-Staging Area (or Index):
-        Before committing changes, you need to stage them. This area acts as a buffer
-Commit State( or Repository)
-        Once the files are staged, we can commit them. This will creates the snapshot of        the files in the repository
+## Phases of Version Control Process
+Working Directory (or Working Tree): This is where you actively modify your files.
+Staging Area (or Index): Before committing changes, you need to stage them. This area acts as a buffer
+Commit State( or Repository): Once the files are staged, we can commit them. This will creates the snapshot of the files in the repository
 
 
 
