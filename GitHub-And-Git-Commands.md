@@ -16,13 +16,8 @@ Documentation            : https://git-scm.com/doc
 ## ## 
 
 
-## Configuration
-git config –global user.name “[name]”
 
-git config –global user.email “[email address]”
-
-
-## Phases of Version Control Process
+# Phases of Version Control Process
 Working Directory (or Working Tree): This is where you actively modify your files.
 
 Staging Area (or Index): Before committing changes, you need to stage them. This area acts as a buffer
@@ -30,10 +25,10 @@ Staging Area (or Index): Before committing changes, you need to stage them. This
 Commit State( or Repository): Once the files are staged, we can commit them. This will creates the snapshot of the files in the repository
 
 
-## Configuration example
+## Configuration 
 
-
-
+* git config –global user.name “[name]”
+* git config –global user.email “[email address]”
 
 1.Setup your name
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.p# ng)
@@ -66,7 +61,7 @@ _Upload the local code changes to a remote git repository by saving updates_
  * Visible at GitHub as remote repository
 
 # Cloning
-## Copy (clone) an Existing Repository to Local Machine
+_Copy (clone) an Existing Repository to Local Machine_
 _Copying an existing repository from remote server to create a local copy._
 
 **Steps**
@@ -86,7 +81,7 @@ URL of the repository
 # Branching
 _Creating a New Version for Different Changes_
 
-## Git branch commands
+**_Git branch commands_**
 _git branch command is used to create, list, or delete branches in your Git repository._
 
 **Steps**
@@ -150,7 +145,6 @@ _"origin" refers to the default name for the remote repository where the reposit
 
 Branch will be visible on the Remote Repository
 
-# Pull Command
 _ Suppose someone made changes to the master branch on the remote repository, and we wanted to incorporate those changes into our branch1._
 
  _In this case we can use **pull command** to fetch the latest changes from the master branch_
