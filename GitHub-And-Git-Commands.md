@@ -9,7 +9,9 @@ Git is a tool that helps to track changes in our code, making it easy to manage 
 
 ## Websites
 GitHub                   : https://github.com
+
 Bash (Command Line)      : https://git-scm.com/downloads
+
 Documentation            : https://git-scm.com/doc
 ## ## 
 
@@ -22,18 +24,19 @@ git config –global user.email “[email address]”
 
 ## Phases of Version Control Process
 Working Directory (or Working Tree): This is where you actively modify your files.
+
 Staging Area (or Index): Before committing changes, you need to stage them. This area acts as a buffer
+
 Commit State( or Repository): Once the files are staged, we can commit them. This will creates the snapshot of the files in the repository
 
 
-
-### Configuration
+## Configuration
 
 
 
 
 1.Setup your name
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.png)
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.p# ng)
 2.Setup your email
 After configuration, Git bash :
 
@@ -41,266 +44,151 @@ After configuration, Git bash :
 
 
 # How to Upload Local Code to a Remote Git Repository
-## Upload the local code changes to a remote git repository by saving updates
+## __Upload the local code changes to a remote git repository by saving updates
 
-       ### Creates a new Git repository to track changes in the project files
+**Steps**
+* Creates a new Git repository to track changes in the project files
 
+* Preparing(staging) the File for Save and Adding it to the Git Repository
 
-       ### Preparing(staging) the File for Save and Adding it to the Git Repository
+* Saving the Changes to the Git Repository
 
+.git file will be created
 
-        ### Saving the Changes to the Git Repository
+* Create/Login to the GitHub
 
-        ### .git file will be created
+* Create a new remote repository
 
+* Linking Local Project to a Remote Repository
 
+* Uploading  Local Changes to the Remote Repository On The Master Branch
 
-
-## Create/Login to the GitHub
-
-
-
-## Create a new remote repository
-
-
-
-
-
-
-
-
-## Linking Local Project to a Remote Repository
-
-
-                             ### Uploading  Local Changes to the Remote Repository On The Master Branch
-
-
-                             ### Visible at GitHub as remote repository
-
-
-
-
-
+ * Visible at GitHub as remote repository
 
 
 # Copy (clone) an Existing Repository to Local Machine
-## Copying an existing repository from remote server to create a local copy.
- URL of the repository
+_Copying an existing repository from remote server to create a local copy._
+
+**Steps**
+URL of the repository
+
+* Creating Local Copy of a Remote Repository
 
 
 
-### Creating Local Copy of a Remote Repository
+* Remote repository is cloned in the local machine
 
 
 
-Remote repository is cloned in the local machine
+* Status of the copied(cloned) repository
 
 
-
-Status of the copied(cloned) repository
-
-
-
-### Creating a New Version for Different Changes
 # Branching
+## Creating a New Version for Different Changes
+
 ## Git branch command
 git branch command is used to create, list, or delete branches in your Git repository.
 git branch command is used to create, list, or delete branches in your Git repository.
-### List the git branches
+
+**Steps**
+*  List the git branches
 
 
 
-### Create a new branch
-### List branches
+*  Create a new branch
+*  List branches
 
 
 
-### Switching into new branch
+* Switching into new branch
 
 
 
-### Modifying the statements in the file
-
-
-
-
-
-
-### Checking the current status of the git repository using git status
-
-
-
-### Preparing the Modified File for Saving
-### Staging the file for saving
+*  Modifying the statements in the file
 
 
 
 
-### Saving Changes with a Message to Describe the Update
+
+
+* Checking the current status of the git repository using git status
 
 
 
-### Uploading the New Branch to the Remote Repository
-Branch added in the remote repository
+* Preparing the Modified File for Saving
+*  Staging the file for saving
 
 
 
-### Checking the current branch
-### Switching the branch into master
-### Merge the changes to the master branch
-  Merging Branch into the Master Branch with the Message
+
+* Saving Changes with a Message to Describe the Update
 
 
-### Uploading Merged Changes to the master branch of the Remote Repository
+
+* Uploading the New Branch to the Remote Repository
+  Branch added in the remote repository
+
+
+
+* Checking the current branch
+*  Switching the branch into master
+*  Merge the changes to the master branch
+   Merging Branch into the Master Branch with the Message
+
+
+* Uploading Merged Changes to the master branch of the Remote Repository
 
 
 
 Changes are updated in the remote repository
 
-
-
-
 Changes updated in the local repository
 
-
-
-
-
 #  Fetch(brings) and Combine changes from a  remote repository into current branch
-             We use pull command for this fetching and integrating
+    We use pull command for this fetching and integrating
 
 
 
 
+**Steps**
 
-### Setting the directory locally
+* Setting the directory locally
 
+* Clone(copying) an existing project from the git repository into the local repository.
 
+* Navigate into the cloned directory.
 
-
-
-### Clone(copying) an existing project from the git repository into the local repository.
-
-###  Navigate into the cloned directory.
-
-### Create a new branch
-
-
-
-
-
-
-### Switch into the new branch
-git checkout  can also be used for switching.
-
-
-
-
-
-### Making changes to the file
-
-
-
-
-
-.
-
-
-
-
-
-### Preparing(staging) the changes for Saving
-
-
-
-
-
-.
-
-
-
-
-
- ### Saving(commit) the Changes
-
-
-
-
-### Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
-
-
-
-
-
-.
-
-"origin" refers to the default name for the remote repository where the repository is hosted
+* Create a new branch
 
 
 
 
 
 
+* Switch into the new branch
+_git checkout  can also be used for switching._
 
 
 
 
-.
+
+* Making changes to the file
+
+* Preparing(staging) the changes for Saving
+
+* Saving(commit) the Changes
+*  Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
+
+_"origin" refers to the default name for the remote repository where the repository is hosted_
+
 
 Branch will be visible on the Remote Repository
 
 
-
-
-
-
-
-
-
-
-.
-
 # Suppose someone made changes to the master branch on the remote repository, and we wanted to incorporate those changes into our branch1.
 
-In this case we can use pull command to fetch the latest changes from the master branch
+ In this case we can use **pull command** to fetch the latest changes from the master branch
 
-
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
 
 ### Updating the master branch in the remote repository
 
