@@ -138,16 +138,9 @@ _git branch command is used to create, list, or delete branches in your Git repo
 
 * Switching into new branch
 
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide28_img22.png)
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/sw1.png)
 
-
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide29_img23.png)
-
-
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide30_img24.png)
-
-
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide30_img25.png)
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/sw2.png)
 
 * Modifying the statements in the file
 
