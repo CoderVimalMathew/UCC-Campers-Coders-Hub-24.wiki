@@ -50,7 +50,7 @@ _How to Upload Local Code to a Remote Git Repository_
 _Upload the local code changes to a remote git repository by saving updates_
 
 **Steps**
-*** Creates a new Git repository to track changes in the project files**
+**Creates a new Git repository to track changes in the project files**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide-9.png)
 
