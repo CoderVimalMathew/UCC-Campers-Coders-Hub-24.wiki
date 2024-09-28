@@ -32,7 +32,7 @@ Commit State( or Repository): Once the files are staged, we can commit them. Thi
 * git config –global user.email “[email address]”
 
 1.Setup your name
-![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.p# ng)
+
 2.Setup your email
 After configuration, Git bash :
 
