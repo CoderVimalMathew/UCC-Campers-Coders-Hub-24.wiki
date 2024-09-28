@@ -68,13 +68,30 @@ _Upload the local code changes to a remote git repository by saving updates_
 
 * Create/Login to the GitHub
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide13_img8.png)
+
 * Create a new remote repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide14_img9.png)
+
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide15_img10.png)
+
 
 * Linking Local Project to a Remote Repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide16_img11.png)
+
 * Uploading  Local Changes to the Remote Repository On The Master Branch
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide17_img12.png)
+
  * Visible at GitHub as remote repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide18_img13.png)
+
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide19_img15.png)
 
 # Cloning
 _Copy (clone) an Existing Repository to Local Machine_
@@ -83,16 +100,22 @@ _Copying an existing repository from remote server to create a local copy._
 **Steps**
 URL of the repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide21_img16.png)
+
 * Creating Local Copy of a Remote Repository
 
-
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide22_img17.png)
 
 * Remote repository is cloned in the local machine
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide23_img19.png)
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide23_img18.png)
 
 
 * Status of the copied(cloned) repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide24_img20.png)
 
 # Branching
 _Creating a New Version for Different Changes_
@@ -103,8 +126,15 @@ _git branch command is used to create, list, or delete branches in your Git repo
 **Steps**
 *  List the git branches
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide27_img21.png)
+
 *  Create a new branch
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide28_img22.png)
+
 *  List branches
+
+
 
 * Switching into new branch
 
