@@ -31,15 +31,15 @@ Commit State( or Repository): Once the files are staged, we can commit them. Thi
 * git config –global user.name “[name]”
 * git config –global user.email “[email address]”
 
-1.Setup your name
+**1.Setup your name**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.png)
 
-2.Setup your email
+**2.Setup your email**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config-gmail.png)
 
-_After configuration, Git bash :_
+**_After configuration, Git bash :_**
 
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/after-config.png)
@@ -50,27 +50,27 @@ _How to Upload Local Code to a Remote Git Repository_
 _Upload the local code changes to a remote git repository by saving updates_
 
 **Steps**
-* Creates a new Git repository to track changes in the project files
+*** Creates a new Git repository to track changes in the project files**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide-9.png)
 
-* Preparing(staging) the File for Save and Adding it to the Git Repository
+*** Preparing(staging) the File for Save and Adding it to the Git Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide10_img5.png)
 
-* Saving the Changes to the Git Repository
+*** Saving the Changes to the Git Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide11_img6.png)
 
-.git file will be created
+**.git file will be created**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide12_img7.png)
 
-* Create/Login to the GitHub
+*** Create/Login to the GitHub**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide13_img8.png)
 
-* Create a new remote repository
+*** Create a new remote repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide14_img9.png)
 
@@ -78,15 +78,15 @@ _Upload the local code changes to a remote git repository by saving updates_
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide15_img10.png)
 
 
-* Linking Local Project to a Remote Repository
+*** Linking Local Project to a Remote Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide16_img11.png)
 
-* Uploading  Local Changes to the Remote Repository On The Master Branch
+*** Uploading  Local Changes to the Remote Repository On The Master Branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide17_img12.png)
 
- * Visible at GitHub as remote repository
+** * Visible at GitHub as remote repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide18_img13.png)
 
@@ -98,22 +98,22 @@ _Copy (clone) an Existing Repository to Local Machine_
 _Copying an existing repository from remote server to create a local copy._
 
 **Steps**
-URL of the repository
+**URL of the repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide21_img16.png)
 
-* Creating Local Copy of a Remote Repository
+*** Creating Local Copy of a Remote Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide22_img17.png)
 
-* Remote repository is cloned in the local machine
+*** Remote repository is cloned in the local machine**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide23_img19.png)
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide23_img18.png)
 
 
-* Status of the copied(cloned) repository
+*** Status of the copied(cloned) repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide24_img20.png)
 
@@ -124,19 +124,19 @@ _Creating a New Version for Different Changes_
 _git branch command is used to create, list, or delete branches in your Git repository._
 
 **Steps**
-*  List the git branches
+***  List the git branches**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide27_img21.png)
 
-*  Create a new branch
+***  Create a new branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide28_img22.png)
 
-*  List branches
+***  List branches**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide27_img21.png)
 
-* Switching into new branch
+*** Switching into new branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide28_img22.png)
 
@@ -149,26 +149,26 @@ _git branch command is used to create, list, or delete branches in your Git repo
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide30_img25.png)
 
-*  Modifying the statements in the file
+***  Modifying the statements in the file**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide31_img26.png)
 
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide31_img27.png)
 
-* Checking the current status of the git repository using git status'
+*** Checking the current status of the git repository using git status'**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide32_img28.png)
 
-* Preparing the Modified File for Saving
+*** Preparing the Modified File for Saving**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide33_img29.png)
 
-* Saving Changes with a Message to Describe the Update
+*** Saving Changes with a Message to Describe the Update**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide34_img30.png)
 
-* Uploading the New Branch to the Remote Repository
+*** Uploading the New Branch to the Remote Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide35_img31.png)
 
@@ -176,29 +176,29 @@ Branch added in the remote repository
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide36_img32.png)
 
-* Checking the current branch
+*** Checking the current branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide37_img33.png)
 
-*  Switching the branch into master
+***  Switching the branch into master**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide37_img34.png)
 
-*  Merge the changes to the master branch
+***  Merge the changes to the master branch**
  _Merging Branch into the Master Branch with the Message_
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide38_img35.png)
 
  
-* Uploading Merged Changes to the master branch of the Remote Repository
+*** Uploading Merged Changes to the master branch of the Remote Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide39_img36.png)
 
-Changes are updated in the remote repository
+**Changes are updated in the remote repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide40_img37.png)
 
-Changes updated in the local repository
+**Changes updated in the local repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide41_img38.png)
 
@@ -208,7 +208,7 @@ _We use pull command for this fetching and integrating_
 
 **Steps**
 
-* Setting the directory locally
+*** Setting the directory locally**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide43_img39.png)
 
@@ -219,41 +219,41 @@ _We use pull command for this fetching and integrating_
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide45_img42.png)
 
-* Navigate into the cloned directory.
+*** Navigate into the cloned directory.**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide46_img43.png)
 
-* Create a new branch
+*** Create a new branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide47_img44.png)
 
 
-* Switch into the new branch
+*** Switch into the new branch**
 _git checkout  can also be used for switching._
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide47_img45.png)
 
-* Making changes to the file
+*** Making changes to the file**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide48_img46.png)
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide48_img47.png)
 
-* Preparing(staging) the changes for Saving
+*** Preparing(staging) the changes for Saving**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide49_img48.png)
 
-* Saving(commit) the Changes
+*** Saving(commit) the Changes**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide50_img49.png)
 
-*  Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
+***  Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))**
 
 _"origin" refers to the default name for the remote repository where the repository is hosted_
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide51_img50.png)
 
-Branch will be visible on the Remote Repository
+**Branch will be visible on the Remote Repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide52_img51.png)
 
@@ -267,15 +267,15 @@ _ Suppose someone made changes to the master branch on the remote repository, an
 
 Steps
 
-* Updating the master branch in the remote repository
+*** Updating the master branch in the remote repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide55_img54.png)
 
-* Make sure we are in the new branch
+*** Make sure we are in the new branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide56_img55.png)
 
-* Fetch the latest changes from remote repository .
+*** Fetch the latest changes from remote repository .**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide57_img56.png)
 
@@ -287,11 +287,11 @@ Changes are reflected from the Master branch(on remote repository) to the New br
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide58_img58.png)
 
-* Pushing the changes to the new branch in the remote repository
+*** Pushing the changes to the new branch in the remote repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide59_img59.png)
 
-Changes are reflected in the remote repository
+**Changes are reflected in the remote repository**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide60_img60.png)
 
@@ -307,27 +307,27 @@ Changes in the new branch
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide63_img62.png)
 
 **Steps**
-* Create pull request to merge the new branch into the master branch
+*** Create pull request to merge the new branch into the master branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide64_img63.png)
 
-* Give the description of the push command(optional)
+*** Give the description of the push command(optional)**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide65_img64.png)
 
-*  Click the merge the pull request
+***  Click the merge the pull request**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide66_img65.png)
 
-*  Click on confirm merge
+***  Click on confirm merge**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide67_img66.png)
 
-Pull request merged successfully
+**Pull request merged successfully**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide68_img67.png)
 
-Changes are updated in the new branch
+**Changes are updated in the new branch**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide69_img68.png)
 
@@ -344,7 +344,7 @@ _Saving the changes by using command:_
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide71_img70.png)
 
 **Steps**
-* Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
+*** Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))**
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide72_img71.png)
 
@@ -356,12 +356,12 @@ Finally, after merging the changes from master into branch1, push(upload) the up
 _Git commands are used to manage and track changes in our project’s codebase._
 _Common commands include :_
    * git init: Initializes a new Git repository.
-* git clone: Copies an existing repository to our local machine.
-* git add: Stages changes to be committed.
-* git commit -m “ ”: Saves staged changes with a descriptive message.
-* git push: Sends local commits to a remote repository.
-* git pull: Fetches and merges changes from a remote repository.
-* git status: Shows the current state of the working directory.
+   * git clone: Copies an existing repository to our local machine.
+   * git add: Stages changes to be committed.
+   * git commit -m “ ”: Saves staged changes with a descriptive message.
+   * git push: Sends local commits to a remote repository.
+   * git pull: Fetches and merges changes from a remote repository.
+   * git status: Shows the current state of the working directory.
 
 
 ### Git Branching
