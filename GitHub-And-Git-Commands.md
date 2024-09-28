@@ -156,25 +156,51 @@ _git branch command is used to create, list, or delete branches in your Git repo
 
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide31_img27.png)
 
-* Checking the current status of the git repository using git status
+* Checking the current status of the git repository using git status'
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide32_img28.png)
 
 * Preparing the Modified File for Saving
-*  Staging the file for saving
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide33_img29.png)
 
 * Saving Changes with a Message to Describe the Update
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide34_img30.png)
+
 * Uploading the New Branch to the Remote Repository
-  Branch added in the remote repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide35_img31.png)
+
+Branch added in the remote repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide36_img32.png)
 
 * Checking the current branch
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide37_img33.png)
+
 *  Switching the branch into master
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide37_img34.png)
+
 *  Merge the changes to the master branch
-   Merging Branch into the Master Branch with the Message
+ _Merging Branch into the Master Branch with the Message_
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide38_img35.png)
+
+ 
 * Uploading Merged Changes to the master branch of the Remote Repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide39_img36.png)
 
 Changes are updated in the remote repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide40_img37.png)
+
 Changes updated in the local repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide41_img38.png)
 
 # Pull Command
 _Fetch(brings) and Combine changes from a  remote repository into current branch_
@@ -184,50 +210,90 @@ _We use pull command for this fetching and integrating_
 
 * Setting the directory locally
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide43_img39.png)
+
 * Clone(copying) an existing project from the git repository into the local repository.
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide45_img41.png)
+
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide45_img42.png)
 
 * Navigate into the cloned directory.
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide46_img43.png)
+
 * Create a new branch
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide47_img44.png)
+
 
 * Switch into the new branch
 _git checkout  can also be used for switching._
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide47_img45.png)
 
 * Making changes to the file
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide48_img46.png)
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide48_img47.png)
+
 * Preparing(staging) the changes for Saving
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide49_img48.png)
+
 * Saving(commit) the Changes
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide50_img49.png)
 
 *  Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
 
 _"origin" refers to the default name for the remote repository where the repository is hosted_
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide51_img50.png)
 
 Branch will be visible on the Remote Repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide52_img51.png)
 
 _ Suppose someone made changes to the master branch on the remote repository, and we wanted to incorporate those changes into our branch1._
 
  _In this case we can use **pull command** to fetch the latest changes from the master branch_
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide54_img52.png)
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide54_img53.png)
+
 Steps
 
 * Updating the master branch in the remote repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide55_img54.png)
+
 * Make sure we are in the new branch
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide56_img55.png)
 
 * Fetch the latest changes from remote repository .
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide57_img56.png)
+
 This command will fetch the latest changes from the master branch and merge them into the current branch (here: branch1).
 
-Changes are reflected from the Master branch(on remote repository)
-                 to the New branch(branch1)
+Changes are reflected from the Master branch(on remote repository) to the New branch(branch1)
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide58_img57.png)
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide58_img58.png)
 
 * Pushing the changes to the new branch in the remote repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide59_img59.png)
+
 Changes are reflected in the remote repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide60_img60.png)
 
 # Pull Request(PR)
 _An alternative approach for Merging the changes_
@@ -236,127 +302,51 @@ _If there is a change in the new branch(branch1) and we needed to merge the chan
 
 Changes in the new branch
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide63_img61.png)
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide63_img62.png)
+
 **Steps**
 * Create pull request to merge the new branch into the master branch
 
-
-
-
-
-
-.
-
-
-
-
-
-
-
-
-.
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide64_img63.png)
 
 * Give the description of the push command(optional)
 
-
-
-
-
-.
-
-
-
-
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-.
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide65_img64.png)
 
 *  Click the merge the pull request
 
-
-
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-.
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide66_img65.png)
 
 *  Click on confirm merge
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide67_img66.png)
 
-
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-.
 Pull request merged successfully
 
-
-
-
-
-
-
-
-
-
-.
-
-
-
-
-
-
-.
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide68_img67.png)
 
 Changes are updated in the new branch
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide69_img68.png)
+
 _We can also use the git commands for staging and saving  the changes instead of doing manually in the GitHub_
-
-
-
-
-
-.
 
 _There is no specific Git command for directly merging a pull request. A pull request (PR) is a feature provided by Git hosting platforms like GitHub. It's not part of the core Git command-line functionality but rather a workflow enabled by these platforms_
 _Saving the changes by using command:_
 
 
 **Using Git commands for staging and saving the changes**
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide71_img69.png)
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide71_img70.png)
+
 **Steps**
 * Uploading(pushing) the Changes to the remote repository(Push the new branch into the remote repository(GitHub Repo))
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide72_img71.png)
 
 Finally, after merging the changes from master into branch1, push(upload) the updated branch back to the remote repository.
 
