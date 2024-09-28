@@ -32,10 +32,16 @@ Commit State( or Repository): Once the files are staged, we can commit them. Thi
 * git config –global user.email “[email address]”
 
 1.Setup your name
+
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config1.png)
+
 2.Setup your email
+
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/config-gmail.png)
-After configuration, Git bash :
+
+_After configuration, Git bash :_
+
+
 ![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/after-config.png)
 
 
@@ -46,11 +52,19 @@ _Upload the local code changes to a remote git repository by saving updates_
 **Steps**
 * Creates a new Git repository to track changes in the project files
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide-9.png)
+
 * Preparing(staging) the File for Save and Adding it to the Git Repository
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide10_img5.png)
 
 * Saving the Changes to the Git Repository
 
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide11_img6.png)
+
 .git file will be created
+
+![](https://github.com/CoderVimalMathew/coolcodes/blob/main/git/images/slide12_img7.png)
 
 * Create/Login to the GitHub
 
